@@ -1,0 +1,34 @@
+{
+  "year5": {
+    "outcome": "log_y5",
+    "n_cells": 448,
+    "n_colleges": 37,
+    "n_fields": 22,
+    "graduates": 374624,
+    "r2_field_only": 0.7489063955287895,
+    "r2_college_only": 0.2659499781978607,
+    "r2_field_and_college": 0.8925816120525047,
+    "corr_raw_within": 0.9932428858714772,
+    "mean_abs_raw": 0.2806425193161096,
+    "mean_abs_within": 0.2850452984902538
+  },
+  "year1": {
+    "outcome": "log_y1",
+    "n_cells": 432,
+    "n_colleges": 37,
+    "n_fields": 22,
+    "graduates": 402747,
+    "r2_field_only": 0.8366690742099665,
+    "r2_college_only": 0.2000532972274084,
+    "r2_field_and_college": 0.8958563694059107,
+    "corr_raw_within": 0.9979039667082764,
+    "mean_abs_raw": 0.3368607486903581,
+    "mean_abs_within": 0.3332445995276249
+  },
+  "growth": {
+    "n_cells": 415,
+    "n_colleges": 37,
+    "base_field_weighted_growth_log": 0.33020334094390486,
+    "r2": 0.7885892047499157
+  }
+}
