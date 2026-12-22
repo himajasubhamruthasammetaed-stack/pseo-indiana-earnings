@@ -1,5 +1,12 @@
 # Early-career earnings by college major in Indiana
 
+**Key findings (Indiana, bachelor's graduates, year 5):**
+- Field of study explains 75% of the variation in median earnings across college × field cells; college explains 27%.
+- Gaps between majors hold within the same college (engineering +27%, computer science +16%, arts −38% vs. business).
+- Health majors start high but grow ~15 log points less than business majors by year 5.
+
+![Field premiums at year 5](outputs/figures/fig2_field_premium_within_college.png)
+
 **Question:** How much do early-career earnings differ across college majors, and do those gaps hold up when you compare majors *inside the same college*?
 
 This is a personal research project using public U.S. Census Bureau data. Everything here (tables and figures) is rebuilt from the raw file with one command.
@@ -49,7 +56,7 @@ Sample for year 5: 448 college × field cells, 37 colleges, 22 fields.
 
 ![Earnings by field](outputs/figures/fig1_earnings_ladder.png)
 
-![Field gaps, pooled vs within college](outputs/figures/fig2_field_premium_within_college.png)
+(The field-gap figure is at the top of this page.)
 
 **3. Some majors catch up between years 1 and 5.** Business medians grow about 33 log points from year 1 to year 5. Within the same college, health professions grow about 15 points less (they start high), while biological and biomedical sciences grow about 20 points more. One possible reason, which these data can't test, is that many biology graduates are in graduate or professional school during year 1.
 
